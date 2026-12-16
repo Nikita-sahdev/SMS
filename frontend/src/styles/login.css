@@ -1,0 +1,367 @@
+.alaga-login-page {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem clamp(1.25rem, 4vw, 3.5rem);
+}
+
+.alaga-login-container {
+  width: 100%;
+  max-width: 1040px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  align-items: center;
+  gap: clamp(2rem, 4.5vw, 4.25rem);
+}
+
+/* Left Column: Illustration */
+.alaga-illustration-col {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.alaga-illustration-img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Right Column: Login Form */
+.alaga-form-col {
+  width: 100%;
+  max-width: 390px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Playful AlagaLMS Wordmark */
+.alaga-logo {
+  margin: 0 0 28px;
+  text-align: center;
+  font-family: 'DynaPuff', 'Chalkboard SE', 'Comic Sans MS', cursive, sans-serif;
+  font-weight: 700;
+  font-size: clamp(2.65rem, 4.3vw, 3.55rem);
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+  user-select: none;
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  white-space: nowrap;
+}
+
+.alaga-logo-letter {
+  display: inline-block;
+}
+
+.alaga-logo-primary {
+  color: #7744b6;
+}
+
+.alaga-logo-secondary {
+  color: #ebafff;
+}
+
+.alaga-letter-1 {
+  transform: rotate(-7deg) translateY(1px);
+}
+
+.alaga-letter-2 {
+  transform: rotate(-2deg) translateY(2px);
+}
+
+.alaga-letter-3 {
+  transform: rotate(2deg) translateY(1px);
+}
+
+.alaga-letter-4 {
+  transform: rotate(-3deg) translateY(3px);
+}
+
+.alaga-letter-5 {
+  transform: rotate(5deg) translateY(0px);
+}
+
+.alaga-letter-6 {
+  transform: rotate(-4deg) translateY(1px);
+  margin-left: 1px;
+}
+
+.alaga-letter-7 {
+  transform: rotate(1deg) translateY(0px);
+}
+
+.alaga-letter-8 {
+  transform: rotate(7deg) translateY(1px);
+}
+
+/* Form Elements */
+.alaga-login-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.alaga-field-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.alaga-field-label {
+  font-family: Georgia, 'Lora', 'Times New Roman', serif;
+  font-size: 1rem;
+  font-weight: 400;
+  color: #67488b;
+  margin-bottom: 6px;
+  text-align: left;
+  line-height: 1.25;
+}
+
+.alaga-input {
+  width: 100%;
+  height: 40px;
+  padding: 0 12px;
+  border: none;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #ece3f6 0%, #e4d8f0 100%);
+  box-shadow: 0 2px 3px rgba(72, 48, 98, 0.3);
+  color: #412961;
+  font-family: Georgia, 'Lora', 'Times New Roman', serif;
+  font-size: 0.95rem;
+  outline: none;
+  transition: box-shadow 0.18s ease, background 0.18s ease;
+}
+
+.alaga-input:focus {
+  background: linear-gradient(180deg, #efe7f8 0%, #e7dcf3 100%);
+  box-shadow:
+    0 2px 4px rgba(72, 48, 98, 0.34),
+    0 0 0 2px rgba(119, 68, 182, 0.25);
+}
+
+.alaga-password-wrapper {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.alaga-input-password {
+  padding-right: 42px;
+}
+
+.alaga-eye-toggle {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  padding: 4px;
+  margin: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  opacity: 0.92;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.alaga-eye-toggle:hover {
+  opacity: 1;
+}
+
+.alaga-eye-toggle:focus-visible {
+  outline: 2px solid #7744b6;
+  outline-offset: 1px;
+}
+
+/* Social & Audio Login Section */
+.alaga-login-with-section {
+  margin-top: 8px;
+}
+
+.alaga-login-with-label {
+  font-family: Georgia, 'Lora', 'Times New Roman', serif;
+  font-size: 1rem;
+  font-weight: 400;
+  color: #67488b;
+  margin: 0 0 12px;
+  text-align: left;
+}
+
+.alaga-provider-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 20px;
+}
+
+.alaga-provider-btn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  transition: transform 0.15s ease;
+}
+
+.alaga-provider-btn:hover {
+  transform: translateY(-2px);
+}
+
+.alaga-provider-btn:active {
+  transform: translateY(0);
+}
+
+.alaga-provider-btn:focus-visible {
+  outline: 2px solid #7744b6;
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+.alaga-provider-icon-box {
+  width: 46px;
+  height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.alaga-provider-google {
+  background-color: #ffffff;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.18);
+}
+
+.alaga-provider-facebook {
+  background-color: #1877f2;
+  border-radius: 50%;
+  box-shadow: 0 2px 5px rgba(24, 119, 242, 0.24);
+}
+
+.alaga-provider-audio {
+  background: linear-gradient(180deg, #ede5f6 0%, #e1d4ee 100%);
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(72, 48, 98, 0.22);
+}
+
+.alaga-provider-text {
+  font-family: Georgia, 'Lora', 'Times New Roman', serif;
+  font-size: 0.68rem;
+  color: #67488b;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+/* Optional subtle status notice (only shown after interaction) */
+.alaga-status-message {
+  display: block;
+  margin-top: 14px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-family: Georgia, 'Lora', 'Times New Roman', serif;
+  font-size: 0.82rem;
+  text-align: center;
+  background-color: #f3ecfa;
+  color: #5a3c80;
+}
+
+.alaga-status-error {
+  background-color: #fdf0f2;
+  color: #9e2a3b;
+}
+
+/* Footer Link */
+.alaga-register-prompt {
+  margin: 26px 0 0;
+  text-align: center;
+  font-family: Georgia, 'Lora', 'Times New Roman', serif;
+  font-size: 0.78rem;
+  color: #5f4282;
+}
+
+.alaga-register-link {
+  color: #58939e;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+.alaga-register-link:hover {
+  color: #417985;
+}
+
+/* Visible Login Submit Button */
+.alaga-submit-btn {
+  width: 100%;
+  height: 40px;
+  margin-top: 4px;
+  margin-bottom: 14px;
+  border: none;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #7f4bc0 0%, #6b3ba8 100%);
+  box-shadow: 0 2px 4px rgba(72, 48, 98, 0.32);
+  color: #ffffff;
+  font-family: Georgia, 'Lora', 'Times New Roman', serif;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.18s ease, background 0.18s ease;
+}
+
+.alaga-submit-btn:hover:not(:disabled) {
+  background: linear-gradient(180deg, #8854c9 0%, #7442b3 100%);
+  box-shadow: 0 3px 6px rgba(72, 48, 98, 0.36);
+}
+
+.alaga-submit-btn:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: 0 1px 2px rgba(72, 48, 98, 0.3);
+}
+
+.alaga-submit-btn:focus-visible {
+  outline: 2px solid #7744b6;
+  outline-offset: 2px;
+}
+
+.alaga-submit-btn:disabled {
+  opacity: 0.72;
+  cursor: not-allowed;
+}
+
+@media (max-width: 860px) {
+  .alaga-login-container {
+    grid-template-columns: 1fr;
+    max-width: 440px;
+    gap: 1.75rem;
+  }
+
+  .alaga-illustration-img {
+    max-width: 340px;
+  }
+
+  .alaga-logo {
+    margin-bottom: 22px;
+  }
+}
